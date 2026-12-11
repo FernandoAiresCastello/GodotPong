@@ -11,21 +11,26 @@
 [node name="root" type="Node2D" unique_id=1174966763]
 
 [node name="bat_bounce_sound" type="AudioStreamPlayer" parent="." unique_id=1025164007]
+unique_name_in_owner = true
 stream = ExtResource("1_272bh")
 
 [node name="wall_bounce_sound" type="AudioStreamPlayer" parent="." unique_id=264707607]
+unique_name_in_owner = true
 stream = ExtResource("1_7mycd")
 
 [node name="background" type="Sprite2D" parent="." unique_id=1341759787]
+unique_name_in_owner = true
 self_modulate = Color(0, 0.3671875, 0.039501574, 1)
 position = Vector2(7.1287155e-05, -3.0517578e-05)
 scale = Vector2(0.9125001, 1.1333332)
 texture = ExtResource("1_ig7tw")
 
 [node name="camera" type="Camera2D" parent="." unique_id=1594840555]
+unique_name_in_owner = true
 zoom = Vector2(0.9, 0.9)
 
 [node name="left_bat" type="Sprite2D" parent="." unique_id=1384906800]
+unique_name_in_owner = true
 position = Vector2(-512, 0)
 texture = ExtResource("2_0xm2m")
 script = ExtResource("3_h2yge")
@@ -33,6 +38,7 @@ upKey = 87
 downKey = 83
 
 [node name="right_bat" type="Sprite2D" parent="." unique_id=2055940789]
+unique_name_in_owner = true
 position = Vector2(512, 0)
 texture = ExtResource("2_0xm2m")
 script = ExtResource("3_h2yge")
@@ -40,32 +46,38 @@ upKey = 4194320
 downKey = 4194322
 
 [node name="ball" type="Sprite2D" parent="." unique_id=1320152283]
+unique_name_in_owner = true
 texture = ExtResource("4_1bvp3")
 script = ExtResource("5_lquwl")
 
 [node name="top_wall" type="Sprite2D" parent="." unique_id=516210834]
+unique_name_in_owner = true
 position = Vector2(0, -417)
 scale = Vector2(79.9375, 1)
 texture = ExtResource("4_1bvp3")
 
 [node name="bottom_wall" type="Sprite2D" parent="." unique_id=957069057]
+unique_name_in_owner = true
 position = Vector2(0, 418)
 scale = Vector2(79.9375, 1)
 texture = ExtResource("4_1bvp3")
 
 [node name="left_wall" type="Sprite2D" parent="." unique_id=965753510]
+unique_name_in_owner = true
 self_modulate = Color(1, 0, 0.20881367, 1)
 position = Vector2(-592, 9.536743e-06)
 scale = Vector2(0.96875024, 51.000004)
 texture = ExtResource("4_1bvp3")
 
 [node name="right_wall" type="Sprite2D" parent="." unique_id=1548524046]
+unique_name_in_owner = true
 self_modulate = Color(1, 0, 0.20881367, 1)
 position = Vector2(592, 1.5258789e-05)
 scale = Vector2(0.96875024, 51.000004)
 texture = ExtResource("4_1bvp3")
 
 [node name="left_score_label" type="Label" parent="." unique_id=1524727355]
+unique_name_in_owner = true
 offset_left = -304.0
 offset_top = -256.0
 offset_right = -264.0
@@ -74,6 +86,7 @@ theme_override_font_sizes/font_size = 40
 text = "0"
 
 [node name="right_score_label" type="Label" parent="." unique_id=619588658]
+unique_name_in_owner = true
 offset_left = 336.0
 offset_top = -256.0
 offset_right = 376.0
